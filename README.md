@@ -6,7 +6,7 @@ Virtual drug screening for heart failure with preserved ejection fraction (HFpEF
 
 1. **Test 1 — sanity check:** reproduces Google's own Panobinostat example on a sample control cell.
 2. **Test 2 — HFpEF drugs:** predicts the transcriptional response to empagliflozin and dapagliflozin (SGLT2 inhibitors with HFpEF outcome data), fetching SMILES live from PubChem.
-3. **Step 3 — your data:** swap in your own iPSC-cardiomyocyte single-cell data as the baseline cell, and score drugs by how much they reverse an HFpEF disease signature.
+3. **Step 3 — a real cardiomyocyte baseline:** swap in a published human cardiomyocyte single-cell dataset as the baseline cell, and score drugs by how much they reverse an HFpEF disease signature. No unpublished data is used anywhere in this repo.
 
 ## Run it
 
@@ -25,9 +25,9 @@ A CellGemma hit is a hypothesis, not a result. Validate top candidates in iPSC-c
 
 ## Roadmap
 
-- [ ] Run Tests 1–2 on real iPSC-CM single-cell data
+- [ ] Run Tests 1–2 on a published human cardiomyocyte dataset
 - [ ] Expand the screen: GLP-1 RAs, finerenone, anti-fibrotics
-- [ ] Fine-tune a cardiomyocyte-specific ExpressionDecoder on iPSC-CM perturbation data
+- [ ] Fine-tune a cardiomyocyte-specific ExpressionDecoder on published cardiomyocyte perturbation data
 
 ## References
 
